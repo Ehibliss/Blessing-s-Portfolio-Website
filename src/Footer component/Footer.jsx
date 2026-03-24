@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <footer>
-      <p>&copy;Bliss.ng </p>
+      <p>&copy; {new Date()}Bliss.ng </p>
     </footer>
   );
 }
