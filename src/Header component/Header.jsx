@@ -17,6 +17,9 @@ function Header() {
           </li>
         </ul>
       </nav>
+      <div>
+        <img src="./assets/hair.jpeg" alt="" />
+      </div>
     </header>
   );
 }
